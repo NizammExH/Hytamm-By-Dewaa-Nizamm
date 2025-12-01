@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Darkmaker By Dewaa Nizamm</title>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@300;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="hytamm.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-moon logo-icon"></i>
+                <div class="logo-text">Anime Darkmaker</div>
+            </div>
+            <div class="tagline">
+                Transformasikan foto anime menjadi versi gelap dengan fokus pada warna kulit
+            </div>
+        </header>
+
+        <div class="main-content">
+            <section class="upload-section">
+                <div class="section-title">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                    <h2>Pratinjau Gambar Asli</h2>
+                </div>
+                
+                <div class="upload-box" id="uploadBox">
+                    <i class="fas fa-file-upload"></i>
+                    <h3>Unggah Foto Anime</h3>
+                    <p>Seret & lepas gambar ke sini atau klik untuk memilih file</p>
+                    <div class="file-info">Semua jenis file gambar (Maks. 15MB)</div>
+                </div>
+                
+                <div class="url-input-section">
+                    <input type="text" class="url-input" id="imageUrl" placeholder="Masukkan URL gambar apa saja...">
+                    <button class="btn" id="loadUrlBtn">
+                        <i class="fas fa-external-link-alt"></i> Muat dari URL
+                    </button>
+                </div>
+                
+                <div class="image-preview" id="originalPreview">
+                    <div class="placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Gambar anime akan muncul di sini</p>
+                    </div>
+                    <img id="originalImage" alt="Pratinjau Gambar Asli">
+                </div>
+                
+                <div class="controls">
+                    <button class="btn btn-process" id="processBtn" disabled>
+                        <i class="fas fa-moon"></i> Hytam Kan Foto
+                    </button>
+                </div>
+            </section>
+            
+            <section class="result-section">
+                <div class="section-title">
+                    <i class="fas fa-star"></i>
+                    <h2>Hasil Hytam (Kulit Gelap)</h2>
+                </div>
+                
+                <div class="loading" id="loading">
+                    <div class="spinner"></div>
+                    <h3 style="margin-bottom: 10px; color: var(--accent-light-blue);">Memproses...</h3>
+                    <p>Sedang menghitamkan warna kulit pada gambar</p>
+                </div>
+                
+                <div class="image-preview" id="resultPreview">
+                    <div class="placeholder">
+                        <i class="fas fa-moon"></i>
+                        <p>Hasil foto dengan kulit yang dihitamkan akan muncul di sini</p>
+                    </div>
+                    <img id="resultImage" alt="Hasil Gambar Gelap">
+                </div>
+                
+                <div class="controls">
+                    <button class="btn" id="downloadBtn" disabled>
+                        <i class="fas fa-download"></i> Download Hasil
+                    </button>
+                    <button class="btn" id="shareBtn" disabled>
+                        <i class="fas fa-share-alt"></i> Bagikan
+                    </button>
+                </div>
+                
+                <div class="result-info">
+                    <h3><i class="fas fa-info-circle"></i> Informasi Hasil</h3>
+                    <p>Fitur ini secara khusus menghitamkan warna kulit pada karakter anime, sementara elemen lain seperti latar, pakaian, dan rambut tetap dipertahankan sesuai aslinya.</p>
+                    <p>Hasil dapat bervariasi tergantung pada karakteristik gambar asli dan deteksi area kulit oleh AI.</p>
+                </div>
+            </section>
+        </div>
+        
+        <div class="features">
+            <div class="feature">
+                <i class="fas fa-robot"></i>
+                <h3>AI Cerdas</h3>
+                <p>Teknologi AI yang hanya menghitamkan warna kulit tanpa mengubah elemen lain pada gambar</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-bolt"></i>
+                <h3>Proses Cepat</h3>
+                <p>Transformasi gambar hanya dalam hitungan detik dengan hasil yang optimal</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-file-download"></i>
+                <h3>Download Gratis</h3>
+                <p>Hasil dapat diunduh secara gratis tanpa batasan dan watermark</p>
+            </div>
+        </div>
+        
+        <footer>
+            <div class="footer-text">Anime Darkmaker By Nizamm</div>
+        </footer>
+    </div>
+
+    <input type="file" id="fileInput" accept="image/*" style="display: none;">
+    
+  <script src="hytammkidss.js"></script>
+</body>
+</html>
